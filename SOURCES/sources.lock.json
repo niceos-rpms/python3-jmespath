@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "jmespath-1.0.1.tar.gz",
+      "gost12": "5fd34a7200863730c71e6f3c4d4a43964b043a80add3ac8f8c4aa7d223e0f905",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "jmespath-1.0.1.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/00/2a/e867e8531cf3e36b41201936b7fa7ba7b5702dbef42922193f05c8976cd6/jmespath-1.0.1.tar.gz",
+      "sha256": "90261b206d6defd58fdd5e85f478bf633a2901798906be2ad389150c5c60edbe",
+      "size": 25843,
+      "token": "https://files.pythonhosted.org/packages/00/2a/e867e8531cf3e36b41201936b7fa7ba7b5702dbef42922193f05c8976cd6/jmespath-1.0.1.tar.gz",
+      "wanted": "jmespath-1.0.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-jmespath",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.1-1",
+    "name": "python3-jmespath",
+    "release": "1",
+    "version": "1.0.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-jmespath.spec",
+    "gost12": "ec09ac1d6901886f8e69263d3e619c2cecf89e9f393c5fa9c6e1c136c6784005",
+    "preprocessed_sha256": "5b3bfb92e0ae402dcaa1ef803a4e0c02d7094ec5c76a690936f1e454364d9195",
+    "sha256": "eb5c36c2a657ce756af46861008aed4ac345ef64084ed25a7c9c87fd669b7bdf"
+  }
+}

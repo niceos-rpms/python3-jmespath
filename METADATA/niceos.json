@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-jmespath:python3-jmespath:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-xml"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(jmespath)"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/jmespath@1.0.1",
+    "purl_rpm": "pkg:rpm/python3-jmespath@1.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "jmespath",
+      "version": "1.0.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "085c7145678ab276e1e45ef549c4d1bf6a2a4d33dc6da432c31eecce8e80fe95",
+  "metadata_format": 2,
+  "package_dir": "python3-jmespath",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-jmespath.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "jmespath-1.0.1.tar.gz",
+        "gost12": "5fd34a7200863730c71e6f3c4d4a43964b043a80add3ac8f8c4aa7d223e0f905",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "jmespath-1.0.1.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/00/2a/e867e8531cf3e36b41201936b7fa7ba7b5702dbef42922193f05c8976cd6/jmespath-1.0.1.tar.gz",
+        "sha256": "90261b206d6defd58fdd5e85f478bf633a2901798906be2ad389150c5c60edbe",
+        "size": 25843,
+        "token": "https://files.pythonhosted.org/packages/00/2a/e867e8531cf3e36b41201936b7fa7ba7b5702dbef42922193f05c8976cd6/jmespath-1.0.1.tar.gz",
+        "wanted": "jmespath-1.0.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.1-1",
+    "gost12": "ec09ac1d6901886f8e69263d3e619c2cecf89e9f393c5fa9c6e1c136c6784005",
+    "license": "MIT",
+    "name_tag": "python3-jmespath",
+    "preprocessed_sha256": "5b3bfb92e0ae402dcaa1ef803a4e0c02d7094ec5c76a690936f1e454364d9195",
+    "release": "1",
+    "sha256": "eb5c36c2a657ce756af46861008aed4ac345ef64084ed25a7c9c87fd669b7bdf",
+    "summary": "JMESPath is a query language for JSON",
+    "url": "https://pypi.python.org/pypi/jmespath",
+    "version": "1.0.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}
